@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-# Multi-stage build for Next.js 14 standalone. Produces a small runtime image
+# Multi-stage build for Next.js 15 standalone. Produces a small runtime image
 # (no node_modules in the final layer) that fits comfortably in the Free Pilot
 # 512 MB tier. Coolify auto-detects the Dockerfile and uses Docker buildpack.
 
